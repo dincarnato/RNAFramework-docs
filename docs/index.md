@@ -3,7 +3,7 @@
 <br />  
 
 !!! alert "News"
-    __[2026-10-08] RNA Framework v2.9.8:__<br/>Major release, introducing the new `rf-covalign` module, substantial performance improvements, and bug fixes! Please update and check the [changelog](https://github.com/dincarnato/RNAFramework/blob/master/CHANGELOG.md) for a complete list of the changes
+    __[2026-12-09] RNA Framework v2.9.9:__<br/>Major release, several bug fixes! Please update and check the [changelog](https://github.com/dincarnato/RNAFramework/blob/master/CHANGELOG.md) for a complete list of the changes
 
 !!! note "Note"
     The ViennaRNA v2.7.0 bug that used to break the pseudoknot detection functionality of `rf-fold` is now worked around, hence RNA Framework v2.9.8 (or greater) can be safely used with any ViennaRNA version from v2.5.0 onwards. Secondary structure plots are now drawn natively, so `RNAplot` is no longer required, and the `-vrp` (or `--vienna-rnaplot`) parameter of `rf-fold` has been removed.

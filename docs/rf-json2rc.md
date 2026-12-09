@@ -39,7 +39,7 @@ __-s__ *or* __--spearman__ | | Spearman will be used instead of Pearson for corr
 __-cf__ *or* __--cap-mut-freqs__ | float | Mutation frequencies will be capped to this value for correlation calculation (>0-1, Default: __1__ (no cap))
 __-ca__ *or* __--corr-all__ | | Each pairwise comparison between each conformation across every replicate needs to exceed the minimum correlation threshold (Default: only the average of all pairwise comparisons needs to exceed the threshold)
 __-cm__ *or* __--corr-by-majority__ | | If two matching windows form *N* conformations, and at least N-1 conformations exceed the minimum correlation threshold, the last conformation is also accepted even if the correlation does not exceed the threshold (requires `-ca`)
-
+__-ro__ *or* __--rm-outliers__ | | Mutation frequencies &gt;1.5x the interquartile range in either profile will be excluded from correlation calculation
 
 <br/>
 ## Understanding the algorithm
